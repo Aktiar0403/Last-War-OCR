@@ -1,0 +1,4 @@
+{
+  "name": "Last War Analytics",
+  "description": "Upload screenshots from Last War to extract leaderboard data into CSV format using Gemini Flash."
+}
